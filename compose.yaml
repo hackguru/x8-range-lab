@@ -1,0 +1,5 @@
+services:
+  x8-range-lab:
+    build: .
+    ports: ["3000:3000"]
+    restart: unless-stopped
